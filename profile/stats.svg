@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Xavier Olive&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 865, Total Commits  (last year) : 1034, Total PRs: 270, Total Issues: 182, Contributed to (last year): 23</desc>
+        <desc id="descId">Total Stars Earned: 865, Total Commits  (last year) : 1037, Total PRs: 270, Total Issues: 182, Contributed to (last year): 23</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 14.681078631450715;
+        stroke-dashoffset: 14.661343940651845;
       }
     }
   
